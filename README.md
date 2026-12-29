@@ -1,76 +1,70 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/landscape-night.webp">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/landscape-day.webp">
-    <img alt="An illustrated autumn valley, with sunlight by day and a crescent moon by night." src="./assets/landscape-day.webp" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/identity-day.svg">
-    <img alt="Kritika Venigalla — AI and Data Science undergraduate, developer and curious builder." src="./assets/identity-day.svg" width="100%">
-  </picture>
-</div>
 
-## About me
+<!-- Seamless 4-slice clickable centered frosted-glass dock inside the hero painting -->
+<!-- TODO: replace Portfolio href with live URL when deployed, and Resume href when ready -->
+<a href="https://github.com/Mskritika20/personal-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-1-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-1-day.svg"><img alt="Portfolio" src="./assets/hero-1-day.svg" width="37%"></picture></a><!--
+--><a href="https://x.com/Mskritika20"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-2-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-2-day.svg"><img alt="X / Twitter" src="./assets/hero-2-day.svg" width="13%"></picture></a><!--
+--><a href="#resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-3-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-3-day.svg"><img alt="Resume" src="./assets/hero-3-day.svg" width="13%"></picture></a><!--
+--><a href="https://www.linkedin.com/in/kritika-venigalla-62a491422/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-4-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-4-day.svg"><img alt="LinkedIn" src="./assets/hero-4-day.svg" width="37%"></picture></a>
 
-I'm **Kritika Venigalla**, a second-year B.Tech student in Artificial Intelligence & Data Science. I enjoy building thoughtful digital experiences, exploring machine learning and understanding how things work beyond the code.
+<br>
 
-My approach to projects is hands-on: ask questions, experiment with data, test assumptions and turn what I learn into useful applications. I'm currently strengthening my mathematical foundations for ML while expanding my backend development skills.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-day.svg">
+  <img alt="About Me — Kritika Venigalla, second-year B.Tech undergraduate in Artificial Intelligence and Data Science. Always learning. Always building. Always evolving." src="./assets/about-day.svg" width="100%">
+</picture>
 
-## Technical toolkit
+<br>
 
-| Domain | Technologies & tools |
-| :--- | :--- |
-| **Programming & web** | Python · JavaScript · TypeScript · HTML5 · CSS3 |
-| **Machine learning & data science** | NumPy · Pandas · Scikit-learn · Matplotlib · Jupyter · Google Colab |
-| **Backend & APIs** | FastAPI · REST APIs · Swagger / OpenAPI · Pytest · Joblib |
-| **Development & deployment** | Git · GitHub · VS Code · Vite · Vercel |
-| **Automation & integrations** | n8n · Make.com · Apify |
-| **Design & analytics** | Figma · WordPress · GA4 · Google Ads · Meta Pixel |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-day.svg">
+  <img alt="Technical toolkit across languages and web, ML and data science, backend and tooling, and automation and design." src="./assets/stack-day.svg" width="100%">
+</picture>
 
-**ML concepts in practice:** exploratory data analysis, NLP, tokenisation, TF-IDF, classification (Naive Bayes, Logistic Regression and Linear SVC), cross-validation, model evaluation and model serialisation.
+<br>
 
-## Selected projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/learning-day.svg">
+  <img alt="Currently learning" src="./assets/learning-day.svg" width="100%">
+</picture>
 
-| Project | What I built |
-| :--- | :--- |
-| [**Email Spam Detection**](https://github.com/Mskritika20/email-spam-detection) | An NLP-based classification pipeline with approximately 97.8% accuracy on historical test data, a FastAPI prediction endpoint and automated API tests. |
-| [**ReReads**](https://github.com/Mskritika20/ReReads) | A web experience for discovering, buying and selling second-hand books. [Live demo](https://re-reads.vercel.app/). |
-| [**Whisper Flow Clone**](https://github.com/Mskritika20/Whisper-flow-clone) | An application development experiment focused on exploring a voice-first workflow. |
-| [**Personal Portfolio**](https://github.com/Mskritika20/personal-portfolio) | A TypeScript and Vite portfolio with a living painted landscape, day/night themes, celestial transitions and ambient leaf animations. |
+<br>
 
-## Currently learning
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-header-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-header-day.svg">
+  <img alt="GitHub activity — Contributions and Languages" src="./assets/activity-header-day.svg" width="100%">
+</picture>
 
-- Probability, statistics and the mathematics behind machine learning
-- Data structures and algorithms in Python
-- Backend architecture, SQL and PostgreSQL
-- React and full-stack application development
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Mskritika20&amp;show_icons=true&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;bg_color=1B213D&amp;border_color=35406B&amp;title_color=F4F3F8&amp;text_color=C2C7DE&amp;icon_color=E8C58C&amp;rank_icon=github">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Mskritika20&amp;show_icons=true&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;bg_color=FAF4EC&amp;border_color=DECBB9&amp;title_color=1F1D24&amp;text_color=4D4756&amp;icon_color=D96B38&amp;rank_icon=github">
+  <img alt="Kritika's GitHub statistics" src="https://github-readme-stats-fast.vercel.app/api?username=Mskritika20&amp;show_icons=true&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;bg_color=FAF4EC&amp;border_color=DECBB9&amp;title_color=1F1D24&amp;text_color=4D4756&amp;icon_color=D96B38&amp;rank_icon=github" height="168">
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Mskritika20&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;background=1B213D&amp;border=35406B&amp;stroke=35406B&amp;ring=E8C58C&amp;fire=E8C58C&amp;currStreakLabel=9FB2F2&amp;currStreakNum=F4F3F8&amp;sideNums=F4F3F8&amp;sideLabels=C2C7DE&amp;dates=C2C7DE">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Mskritika20&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;background=FAF4EC&amp;border=DECBB9&amp;stroke=DECBB9&amp;ring=D96B38&amp;fire=D96B38&amp;currStreakLabel=4C63B6&amp;currStreakNum=1F1D24&amp;sideNums=1F1D24&amp;sideLabels=4D4756&amp;dates=4D4756">
+  <img alt="Kritika's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Mskritika20&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;background=FAF4EC&amp;border=DECBB9&amp;stroke=DECBB9&amp;ring=D96B38&amp;fire=D96B38&amp;currStreakLabel=4C63B6&amp;currStreakNum=1F1D24&amp;sideNums=1F1D24&amp;sideLabels=4D4756&amp;dates=4D4756" height="168">
+</picture>
 
-**Next goals:** evolve ReReads into a full-stack project, build stronger ML experiments, participate in Kaggle competitions and contribute to open source.
+<br>
 
-## GitHub activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mskritika20&amp;layout=compact&amp;langs_count=6&amp;card_width=460&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;bg_color=1B213D&amp;border_color=35406B&amp;title_color=F4F3F8&amp;text_color=C2C7DE">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mskritika20&amp;layout=compact&amp;langs_count=6&amp;card_width=460&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;bg_color=FAF4EC&amp;border_color=DECBB9&amp;title_color=1F1D24&amp;text_color=4D4756">
+  <img alt="Most used languages across Kritika's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mskritika20&amp;layout=compact&amp;langs_count=6&amp;card_width=460&amp;disable_animations=true&amp;hide_border=false&amp;border_radius=12&amp;bg_color=FAF4EC&amp;border_color=DECBB9&amp;title_color=1F1D24&amp;text_color=4D4756">
+</picture>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Mskritika20&amp;show_icons=true&amp;hide_border=true&amp;bg_color=1B213D&amp;title_color=F4F3F8&amp;text_color=C2C7DE&amp;icon_color=E8C58C&amp;rank_icon=github">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Mskritika20&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F5E5D8&amp;title_color=1F1D24&amp;text_color=4D4756&amp;icon_color=D96B38&amp;rank_icon=github">
-    <img alt="Kritika's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Mskritika20&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F5E5D8&amp;title_color=1F1D24&amp;text_color=4D4756&amp;icon_color=D96B38&amp;rank_icon=github" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mskritika20&amp;layout=compact&amp;hide_border=true&amp;bg_color=1B213D&amp;title_color=F4F3F8&amp;text_color=C2C7DE">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mskritika20&amp;layout=compact&amp;hide_border=true&amp;bg_color=F5E5D8&amp;title_color=1F1D24&amp;text_color=4D4756">
-    <img alt="Languages in Kritika's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mskritika20&amp;layout=compact&amp;hide_border=true&amp;bg_color=F5E5D8&amp;title_color=1F1D24&amp;text_color=4D4756" width="49%">
-  </picture>
-</div>
+<br>
 
-## Connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-day.svg">
+  <img alt="Learn something. Build something. Break something. Understand why. Repeat." src="./assets/footer-day.svg" width="100%">
+</picture>
 
-[GitHub](https://github.com/Mskritika20) · [X / Twitter](https://x.com/Mskritika20)
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-day.svg">
-    <img alt="Learn something. Build something. Break something. Understand why. Repeat." src="./assets/footer-day.svg" width="100%">
-  </picture>
 </div>
