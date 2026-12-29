@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="108" viewBox="0 0 1000 108" role="img" aria-label="Learn something. Build something. Break something. Understand why. Repeat.">
+  <rect width="1000" height="108" rx="12" fill="#202B58"/>
+  <path d="M65 30h870" stroke="#938EC9" stroke-width="1"/>
+  <text x="500" y="65" fill="#FFF0CD" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25">Learn something. Build something. Break something. Understand why. Repeat.</text>
+  <path d="M65 85h870" stroke="#938EC9" stroke-width="1"/>
+</svg>
