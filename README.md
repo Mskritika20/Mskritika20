@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Seamless 3-slice clickable centered frosted-glass dock inside the hero painting -->
-<!-- TODO: replace Portfolio href with live URL when deployed -->
-<a href="https://github.com/Mskritika20/personal-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-1-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-1-day.svg"><img alt="Portfolio" src="./assets/hero-1-day.svg" width="43%"></picture></a><!--
+<a href="https://kritikavenigalla.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-1-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-1-day.svg"><img alt="Portfolio" src="./assets/hero-1-day.svg" width="43%"></picture></a><!--
 --><a href="https://x.com/Mskritika20"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-2-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-2-day.svg"><img alt="X / Twitter" src="./assets/hero-2-day.svg" width="14%"></picture></a><!--
 --><a href="https://www.linkedin.com/in/kritika-venigalla-62a491422/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-3-night.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-3-day.svg"><img alt="LinkedIn" src="./assets/hero-3-day.svg" width="43%"></picture></a>
 
