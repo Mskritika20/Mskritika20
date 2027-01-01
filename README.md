@@ -26,14 +26,6 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/learning-day.svg">
-  <img alt="Currently learning" src="./assets/learning-day.svg" width="100%">
-</picture>
-
-<br>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-header-night.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-header-day.svg">
   <img alt="GitHub activity — Contributions and Languages" src="./assets/activity-header-day.svg" width="100%">

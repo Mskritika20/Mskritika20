@@ -9,8 +9,7 @@ The entire profile README is built as a continuous, painted-landscape editorial 
 | `landscape-day.webp` / `landscape-night.webp` | Original hand-painted autumn valley source plates, preserved unchanged. |
 | `hero-{1..4}-{day,night}.svg` | Seamless 4-column `1200×620` painted autumn valley hero with a centered frosted-glass floating capsule containing 4 clickable links (`Portfolio`, `X / Twitter`, `Resume`, `LinkedIn`) and 8 CSS-animated botanical falling leaves. Exact integer widths (`37% + 13% + 13% + 37% = 100%`) keep slices seamless with zero whitespace. |
 | `about-{day,night}.svg` | Translucent frosted-glass About Me card with full bio, inline bold highlights, italic closing line, and 2 slow-drifting edge leaves. |
-| `stack-{day,night}.svg` | Painted backdrop hosting the `TECHNICAL TOOLKIT` pill, 4 spacious full-width domain rows (27 vector marks), and 2-line ML concepts bar. |
-| `learning-{day,night}.svg` | Full-width frosted-glass Currently Learning card in a balanced 2×2 grid with 2 drifting edge leaves. |
+| `stack-{day,night}.svg` | Painted backdrop hosting the `TECHNICAL TOOLKIT` pill and 4 spacious full-width domain rows (25 vector marks). |
 | `activity-header-{day,night}.svg` | Section header band for GitHub Activity. |
 | `footer-{day,night}.svg` | Lower meadow horizon backdrop with frosted closing quote band, botanical ornament, and drifting leaves. |
 
